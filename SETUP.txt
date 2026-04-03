@@ -1,0 +1,81 @@
+# ⚡ QUICK REFERENCE: Run Both Services
+
+## 🎯 Fastest Way to Run Everything
+
+### **Option 1: Click & Run (EASIEST)**
+Double-click this file from Windows Explorer:
+```
+start-all.bat
+```
+or
+```
+start-all.ps1
+```
+
+---
+
+### **Option 2: One Command**
+```bash
+npm start
+```
+This runs:
+- Frontend on **http://localhost:5173**
+- Backend on **http://localhost:5000**
+
+Both in the same terminal!
+
+---
+
+### **Option 3: Two Terminals (Most Control)**
+
+**Terminal 1:**
+```bash
+cd backend
+npm start
+```
+
+**Terminal 2:**
+```bash
+npm run dev
+```
+
+---
+
+## 📊 What to Expect
+
+| Service | URL | Status |
+|---------|-----|--------|
+| **Frontend** | http://localhost:5173 | React website loads |
+| **Backend** | http://localhost:5000/api/health | Returns `{"status":"OK"}` |
+
+---
+
+## 🧪 Test It
+
+Once running, try these in your browser:
+
+1. **Visit front end:**
+   - Go to http://localhost:5173
+
+2. **Test contact form:**
+   - Fill out contact form
+   - Should show success message
+
+3. **Test newsletter:**
+   - Enter email in footer
+   - Should subscribe successfully
+
+4. **Test admissions:**
+   - Fill out application form
+   - Should show confirmation
+
+---
+
+## ❌ Stop Services
+
+- **From same terminal:** Press `Ctrl+C`
+- **From separate windows:** Close the windows or press `Ctrl+C`
+
+---
+
+**👉 See RUN_BOTH_SERVICES.md for detailed guide**

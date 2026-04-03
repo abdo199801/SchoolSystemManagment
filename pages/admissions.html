@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admissions | École Excellence</title>
+  <link rel="stylesheet" href="../style.css" />
+  <meta name="description" content="Processus d'admission et formulaire d'inscription à l'École Excellence." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html">École<span>Excellence</span></a>
+      <nav class="nav-menu">
+        <a href="../index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="academics.html">Académique</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn-outline" href="admissions.html">S'inscrire</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="admissions-page">
+      <h1>Admissions</h1>
+      <p>Rejoignez notre communauté éducative. Les inscriptions sont ouvertes pour l'année scolaire 2026-2027.</p>
+
+      <div class="admissions-info">
+        <div style="margin-bottom: 2rem;">
+          <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&h=300&q=80" alt="Famille heureuse visitant l'école" style="width: 100%; height: 250px; object-fit: cover; border-radius: 16px; margin-bottom: 1.5rem; box-shadow: 0 8px 25px rgba(0,0,0,0.1);" />
+        </div>
+        <div>
+          <h2>Processus d'admission</h2>
+          <ol>
+            <li>Remplissez le formulaire en ligne</li>
+            <li>Entretien avec la direction</li>
+            <li>Visite du campus</li>
+            <li>Confirmation d'admission</li>
+          </ol>
+        </div>
+
+        <div>
+          <h2>Frais de scolarité</h2>
+          <ul>
+            <li>Maternelle : 25 000 MAD/an</li>
+            <li>Primaire : 30 000 MAD/an</li>
+            <li>Collège : 35 000 MAD/an</li>
+            <li>Lycée : 40 000 MAD/an</li>
+          </ul>
+
+          <h2>Documents requis</h2>
+          <ul>
+            <li>Copie du certificat de naissance</li>
+            <li>Bulletins scolaires des 2 dernières années</li>
+            <li>Certificat médical</li>
+            <li>Photos d'identité</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="admission-form-section">
+        <h2>Formulaire d'inscription</h2>
+        <form action="mailto:contact@ecoleexcellence.ma" method="post" enctype="text/plain" class="admission-form">
+          <input type="text" name="parentName" placeholder="Nom du parent/tuteur" required />
+          <input type="text" name="childName" placeholder="Nom de l'enfant" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <input type="tel" name="phone" placeholder="Téléphone" required />
+          <select name="grade" required>
+            <option value="">Sélectionnez le niveau</option>
+            <option value="maternelle">Maternelle</option>
+            <option value="primaire">Primaire</option>
+            <option value="college">Collège</option>
+            <option value="lycee">Lycée</option>
+          </select>
+          <button type="submit" class="btn-primary">Soumettre la demande</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div className="container footer-grid">
+      <div>
+        <h3>Contactez-nous</h3>
+        <p>123 Avenue de la Connaissance, Ville</p>
+        <p>Tél : +212 600 000 001</p>
+        <p>Email : contact@ecoleexcellence.ma</p>
+      </div>
+      <div>
+        <h3>Réseaux sociaux</h3>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="https://wa.me/212600000001" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 École Excellence. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>
